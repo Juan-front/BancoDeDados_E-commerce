@@ -1,31 +1,25 @@
-# Projeto Conceitual de Banco de Dados - Oficina Mecânica
+📦 Projeto Conceitual de Banco de Dados – E-commerce
 
-Este projeto apresenta o modelo conceitual de um sistema de controle e gerenciamento de ordens de serviço em uma oficina mecânica.
+Este projeto apresenta um modelo conceitual refinado para um sistema de e-commerce, desenvolvido com base nos princípios de modelagem de banco de dados. O diagrama foi criado utilizando a ferramenta Draw.io e está disponível neste repositório.
 
-## Escopo
+🔍 Escopo do Modelo
 
-- Clientes levam veículos para consertos ou revisões.
-- Cada veículo gera uma Ordem de Serviço (OS).
-- Uma equipe de mecânicos é designada para cada OS.
-- Serviços e peças são vinculados à OS, compondo o valor total.
-- Mecânicos possuem código, nome, endereço e especialidade.
-- Cada OS possui número, data de emissão, valor, status e data de conclusão.
+O modelo contempla os seguintes requisitos:
 
-## Entidades Principais
-- Cliente
-- Veículo
-- Ordem de Serviço
-- Equipe
-- Mecânico
-- Serviço
-- Peça
+- Cliente PF e PJ: Uma conta pode ser de Pessoa Física (CPF) ou Pessoa Jurídica (CNPJ), mas não pode conter ambas as informações.
+- Pagamento: Cada conta pode cadastrar múltiplas formas de pagamento (cartão, boleto, pix).
+- Entrega: Cada pedido possui uma entrega vinculada, com atributos de status e código de rastreio.
 
-## Relacionamentos
-- Cliente possui Veículo.
-- Veículo gera OS.
-- OS é atribuída a uma Equipe.
-- Equipe é composta por Mecânicos.
-- OS inclui Serviços e Peças.
-- Cliente autoriza OS.
+🧩 Entidades e Relacionamentos
 
-O modelo foi desenvolvido utilizando a ferramenta [Draw.io](https://app.diagrams.net/) e está disponível neste repositório.
+- Cliente PF: CPF, Nome  
+- Cliente PJ: CNPJ, Razão Social  
+- Conta: Relaciona-se com Cliente PF ou PJ  
+- Pagamento: Multivalorado, vinculado à Conta  
+- Pedido: Associado à Conta  
+- Entrega: Associada ao Pedido, com status e código de rastreio  
+- Produto: Vinculado ao Pedido  
+
+📌 Diagrama Conceitual
+
+Você pode visualizar o diagrama abaixo ou abrir o arquivo .drawio para edição:
